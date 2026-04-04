@@ -6,7 +6,7 @@ Hi 👋 I'm Samir Shaikh, a Full Stack Developer & UI Designer.
 This repository contains modern UI/UX designs created using Figma including dashboards, mobile apps and landing pages.
 
 ## 📸 Preview
-![UI](images/ui1.png)
+![UI](images/photo_5208558401397844709_y.jpg)
 ![UI](images/ui2.png)
 
 ## 🎯 Features
