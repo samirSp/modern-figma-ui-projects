@@ -7,7 +7,13 @@ This repository contains modern UI/UX designs created using Figma including dash
 
 ## 📸 Preview
 ![UI](images/photo_5208558401397844709_y.jpg)
-![UI](images/ui2.png)
+![UI](images/photo_5262623076057739204_y.jpg)
+![UI](images/photo_5262623076057739258_y.jpg)
+![UI](images/photo_5262623076057739346_y.jpg)
+![UI](images/photo_5262623076057739204_y.jpg)
+![UI](images/photo_5262623076057739354_y.jpg)
+![UI](images/photo_5407037756498111300_y.jpg)
+
 
 ## 🎯 Features
 - Clean & Modern UI
